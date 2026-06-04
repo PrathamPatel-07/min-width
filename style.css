@@ -1,0 +1,731 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(234, 205, 189);
+    border: 20vh solid #504444;
+}
+.nav{
+    height: 20vh;
+    width: 100%;
+    background-color: rgb(234, 205, 189);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.logo{
+    width: 30%;
+    padding: 25px;  
+}
+.lp{
+    font-size: 70px;
+}
+.lname{
+    font-size: 30px;
+    font-weight: 700;
+    color: brown;
+}
+.nb{
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+    display: flex;
+    flex-wrap: wrap;
+}
+.nbutton{
+    font-size: 25px;
+}
+.photo{
+    height: 60vh;
+    width: 100%;
+    background-image: url(fresh-roasted-coffee-bean-background-with-cup-coffee-with-copy-space_769259-75.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40px;
+}
+.t1{
+    color:  rgb(234, 205, 189);;
+    font-size: 50px;
+    font-weight: 100;
+    
+}
+.t2{
+    margin-top: 5px;
+    font-size: 70px;
+    font-weight: 900;
+    color:  rgb(234, 205, 189);;
+}
+.but{
+     margin-top: 25px;
+    background-color: white;
+    padding-left: 10px;
+    padding-right: 10PX;
+    padding-top: 3PX;
+    padding-bottom: 3px;
+    border-radius: 25px;
+    font-weight: 700;
+    width: 100px;
+}
+.he1{
+    margin-top: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 50px;
+    font-weight: 700;
+    background-color: rgb(234, 205, 189);
+}
+.he2{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 300;
+    background-color: rgb(234, 205, 189);
+}
+.coffe{
+    height: 40vh;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+}
+.ccard1{
+    width: 30%;
+    height: inherit;
+    background-image: url(coffe\ matc\ ha.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.ccard2{
+    width: 30%;
+    height: inherit;
+    background-image: url(expresso\ americano.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.ccard3{
+    width: 30%;
+    height: inherit;
+    background-image: url(cappuccino.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.dash{
+    margin-top: 20px;
+    background-color: white;
+    height: 2px;
+    width: 100px;
+    margin-right: 40px;
+}
+.ct1{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+}
+.ct2{
+    margin-right: 50px;
+    margin-top: 50px;
+    color: white;
+    font-size: 30px;
+}
+.shakes{
+    height: 60vh;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+}
+.scard1{
+    background-color: #D2B5A5;
+    width: 30%;
+    height: inherit;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+img{
+    height: 40vh;
+    width: inherit;
+}
+.Like{
+    padding: 10px;
+    width: 100px;
+    border-radius: 20px;
+}
+.jca{
+    margin-top: 7px;
+    font-size: 30px;
+    font-weight: 500;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.st1{
+    font-size: 30px;
+    font-weight: 700;
+}
+.blog{
+    height: 93vh;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+    padding-bottom: 10vh;
+}
+.bl1{
+    background-color: #D2B5A5;
+    width: 30%;
+    height: 90%;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.bi{
+    height: 40vh;
+    width: 100%;
+    
+}
+.ir{
+    border-radius: 20px;
+}
+.explore{
+    margin-top: 20px;
+    height: 20px;
+    width: 100px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background-color: #D2B5A5;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.end{
+    background-color: black;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.em{
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 20px;
+    border-top: 3px solid white;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    
+}
+.ed1{
+    display: flex;
+    flex-direction: column;
+}
+.st{
+    margin-top: 10px;
+    font-size: 20px;
+    color: #DDCDC5;
+}
+.t{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    font-size: 50px;   
+}
+.e{
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90%;
+    height: 10vh;
+    background-color: #7F655A;
+    display: flex;
+    justify-content: space-around;
+}
+.pt{
+    margin-top: 10px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #DDCDC5;
+}
+@media (min-width:320px)
+{
+    body{
+        border: 2vh solid #504444 ;
+    }
+    .nav{
+        height: 30vh;
+    }
+    .logo{
+        padding: 0;
+    }
+    .lp{
+        font-size: 40px;
+    }
+    .lname{
+        font-size: 20px;
+    }
+    .nbutton{
+        font-size: 10px;
+    }
+    .photo{
+        padding: 0;
+        height: 40vh;
+    }
+    .t1{
+        font-size: 20px;
+    }
+    .t2{
+        font-size: 20px;
+    }
+    .he1{
+        font-size: 25px;
+    }
+    .he2{
+        font-size: 13px;
+    }
+    .coffe{
+        height: 80vh;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .ccard1{
+        width: 100%;
+    }
+    .ccard2{
+        width: 100%;
+    }
+    .ccard3{
+        width: 100%;
+    }
+    .ct2{
+        margin-top: 10px;
+        font-size: 20px;
+    }
+    .shakes{
+        height: 180vh;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .scard1{
+        width: 100%;
+    }
+    .blog{
+        height: 270vh;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .bl1{
+        width: 100%;
+    }
+    .end{
+        height: 100vh;
+    }
+    .em{ 
+        flex-direction: column;
+        margin: 0;
+    }
+    .ct1{
+        font-size: 20px;
+    }
+    .st{
+        font-size: 10px;
+    }
+    .t{
+        font-size: 20px;
+    }
+    .pt{
+        font-size: 13px;
+    }
+    .st1{
+        font-size: 20px;
+    }
+    .binf{
+        font-size: 15px;
+    }
+    .e{
+        margin: 0;
+        width: 100%;
+    }
+    
+}
+@media (min-width:480px)
+{
+        body{
+            border: 3vh solid #504444 ;
+        }
+        .nav{
+            height: 17vh;
+        }
+        .nbutton{
+            font-size: 15px;
+        }
+        .t1{
+            font-size: 25px;
+        }
+        .t2{
+            font-size: 25px;
+        }
+        .he1{
+            font-size: 30px;
+        }
+        .he2{
+            font-size: 17px;
+        }
+        .ccard1{
+            width: 90%;
+            margin-left: 5%;
+        }
+        .ccard2{
+            width: 90%;
+            margin-left: 5%;
+        }
+        .ccard3{
+            width: 90%;
+            margin-left: 5%;
+        }
+        .ct1{
+            font-size: 30px;
+        }
+        .st{
+            font-size: 15px;
+        }
+}
+@media(min-width:720px)
+{
+    .coffe{
+        flex-direction: row;
+        gap: 0px;
+       
+    }
+    .ccard1{
+            width: 32%;
+        }
+    .ccard2{
+            width: 32%;
+        }
+    .ccard3{
+            width: 32%;
+            margin-right: 15px;
+        }
+        .shakes{
+            height: 60vh;
+            flex-direction: row;
+            gap: 0;
+        }
+        .scard1{
+            width: 32%;
+        }
+        .like{
+            padding: 5px;
+            width: 50px;
+        }
+        .jca{
+            font-size: 20px;
+        }
+        .blog{
+            height: 111vh;
+            flex-direction: row;
+        }
+        .bl1{
+            width: 32% ;
+        }
+        .pt{
+            font-size: 18px;
+        }
+}
+@media(min-width:1024px)
+{
+    body {
+    background-color: rgb(234, 205, 189);
+    border: 20vh solid #504444;
+}
+.nav{
+    height: 20vh;
+    width: 100%;
+    background-color: rgb(234, 205, 189);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.logo{
+    width: 30%;
+    padding: 25px;  
+}
+.lp{
+    font-size: 70px;
+}
+.lname{
+    font-size: 30px;
+    font-weight: 700;
+    color: brown;
+}
+.nb{
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+    display: flex;
+    flex-wrap: wrap;
+}
+.nbutton{
+    font-size: 25px;
+}
+.photo{
+    height: 60vh;
+    width: 100%;
+    background-image: url(fresh-roasted-coffee-bean-background-with-cup-coffee-with-copy-space_769259-75.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40px;
+}
+.t1{
+    color:  rgb(234, 205, 189);;
+    font-size: 50px;
+    font-weight: 100;
+    
+}
+.t2{
+    margin-top: 5px;
+    font-size: 70px;
+    font-weight: 900;
+    color:  rgb(234, 205, 189);;
+}
+.but{
+     margin-top: 25px;
+    background-color: white;
+    padding-left: 10px;
+    padding-right: 10PX;
+    padding-top: 3PX;
+    padding-bottom: 3px;
+    border-radius: 25px;
+    font-weight: 700;
+    width: 100px;
+}
+.he1{
+    margin-top: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 50px;
+    font-weight: 700;
+    background-color: rgb(234, 205, 189);
+}
+.he2{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 300;
+    background-color: rgb(234, 205, 189);
+}
+.coffe{
+    height: 40vh;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+}
+.ccard1{
+    width: 30%;
+    height: inherit;
+    background-image: url(coffe\ matc\ ha.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.ccard2{
+    width: 30%;
+    height: inherit;
+    background-image: url(expresso\ americano.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.ccard3{
+    width: 30%;
+    height: inherit;
+    background-image: url(cappuccino.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.dash{
+    margin-top: 20px;
+    background-color: white;
+    height: 2px;
+    width: 100px;
+    margin-right: 40px;
+}
+.ct1{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+}
+.ct2{
+    margin-right: 50px;
+    margin-top: 50px;
+    color: white;
+    font-size: 30px;
+}
+.shakes{
+    height: 60vh;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+}
+.scard1{
+    background-color: #D2B5A5;
+    width: 30%;
+    height: inherit;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+img{
+    height: 35vh;
+    width: 100%;
+}
+.Like{
+    padding: 10px;
+    width: 100px;
+    border-radius: 20px;
+}
+.jca{
+    margin-top: 7px;
+    font-size: 30px;
+    font-weight: 500;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.st1{
+    font-size: 30px;
+    font-weight: 700;
+}
+.blog{
+    height: 93vh;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+    padding-bottom: 10vh;
+}
+.bl1{
+    background-color: #D2B5A5;
+    width: 30%;
+    height: 100%;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.bi{
+    height: 40vh;
+    width: 100%;
+    
+}
+.ir{
+    border-radius: 20px;
+}
+.explore{
+    margin-top: 20px;
+    height: 20px;
+    width: 100px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background-color: #D2B5A5;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.end{
+    background-color: black;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.em{
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 20px;
+    border-top: 3px solid white;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.ed1{
+    display: flex;
+    flex-direction: column;
+}
+.st{
+    margin-top: 10px;
+    font-size: 20px;
+    color: #DDCDC5;
+}
+.t{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    font-size: 50px;   
+}
+.e{
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90%;
+    height: 10vh;
+    background-color: #7F655A;
+    display: flex;
+    justify-content: space-around;
+}
+.pt{
+    margin-top: 10px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #DDCDC5;
+}
+}
